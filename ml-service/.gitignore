@@ -1,0 +1,10 @@
+.venv/
+__pycache__/
+*.pyc
+
+data/*.csv
+data/location.json
+
+models/*.joblib
+
+.env
